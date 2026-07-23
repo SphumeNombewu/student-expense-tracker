@@ -1,13 +1,43 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>ExpenseWise</title>
-</head>
+{% extends "base.html" %}
 
-<body style="background:red;">
+{% block title %}
+Home
+{% endblock %}
 
-<h1>Hello Phumi! 🎉</h1>
+{% block content %}
 
-<p>If you can see this, Flask is working!</p>
+<section class="hero">
 
-</body>
+    <h1>Manage Your Money Smarter 💰</h1>
+
+    <p>
+        ExpenseWise helps students track expenses,
+        manage budgets and build better financial habits.
+    </p>
+
+    <a href="/register" class="btn">
+        Get Started
+    </a>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h2>📊 Expense Tracking</h2>
+        <p>Record every expense quickly.</p>
+    </div>
+
+    <div class="card">
+        <h2>💵 Budget Planning</h2>
+        <p>Create monthly budgets.</p>
+    </div>
+
+    <div class="card">
+        <h2>📈 Spending Analytics</h2>
+        <p>See where your money goes.</p>
+    </div>
+
+</section>
+
+{% endblock %}
